@@ -4,7 +4,7 @@
 
 ## 启动与迁移
 
-在 Releases 下载 `K-Data-Analysis-v1.0.0-Windows-x64.zip`，完整解压后双击 `ResearchAgent.exe`。从旧工作区升级时可继续使用项目根目录的 `启动应用.bat`。
+完整解压 Windows x64 便携包后双击 `ResearchAgent.exe`。从旧工作区升级时可继续使用项目根目录的 `启动应用.bat`。[从 GitHub Releases 下载](https://github.com/ykiii5277-web/K-Data-Analysis/releases/latest)
 
 - 支持 Windows 10/11 x64。
 - 迁移时将旧版的「工作数据」文件夹复制到新版程序旁，完整保留包含仓库、结果及配置的目录结构。
@@ -13,6 +13,25 @@
 - 当前包不适用于 macOS/Linux。
 
 使用 `build_desktop.ps1` 自行打包时，开发构建位于 `dist/ResearchAgent/`。
+
+## 界面演示
+
+用虚构的社区图书馆借阅调查查看缺失、样本分布与变量关系。相同的示范数据可从应用内「使用说明」下载。
+
+![初步探索界面显示借阅册数直方图、缺失数和描述统计](research_agent/guide_assets/explore.png)
+
+<details>
+<summary>数据整理与结果导出</summary>
+
+在变量表中核对字段名与类型，按需定义新变量或批量处理。
+
+![数据处理界面显示变量名、变量类型和定义新变量按钮](research_agent/guide_assets/variables.png)
+
+在结果页查看统计表、图表和分析条件，可导出阅读版报告或完整复现包。
+
+![分析结果界面显示研究概述、统计表、图表和导出报告入口](research_agent/guide_assets/report.png)
+
+</details>
 
 ## 数据集工作台
 
