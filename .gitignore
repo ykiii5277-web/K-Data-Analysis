@@ -1,0 +1,16 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+outputs/
+.streamlit/secrets.toml
+*.log
+test-results/
+build/
+dist/
+release/
+工作数据/
+工作数据迁移备份/
+*.sqlite3*
+model_settings.json
+*.zip
